@@ -1,15 +1,18 @@
-# Developer_Kiran | Senior Software Engineer
+# Hi, I'm Kiran | Senior C++ Software Engineer
 
-**C++ Developer | Localization | HD Maps | Root Cause Analysis**
+**Real-Time Systems | Localization | HD Maps | Root Cause Analysis**
 
 Senior Software Engineer specializing in C++ for real-time, sensor-driven systems. I build and debug C++ software for localization and map-based workflows, and I investigate complex failures across large codebases, from sensor inputs to system-level behavior.
-
-**Open to Senior C++ Software Engineer roles in any domain.**
 
 [Email](mailto:oravikiran2589@gmail.com) | [GitHub](https://github.com/obilisettyravi) | [Public projects](https://github.com/obilisettyravi?tab=repositories)
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Open to work](https://img.shields.io/badge/Open%20to-Senior%20C%2B%2B%20roles-087F5B?style=flat)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white)
+![GCC](https://img.shields.io/badge/GCC-A42E2B?style=flat)
+![Clang](https://img.shields.io/badge/Clang-262D3A?style=flat&logo=llvm&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 ## Current Role & Experience
 
@@ -29,7 +32,7 @@ Senior Software Engineer specializing in C++ for real-time, sensor-driven system
 | Algorithms and data | Localization, sensor fusion inputs (GPS, odometry), coordinate transforms, HD maps, graph algorithms, spatial indexing |
 | Debugging | Root cause analysis, failure triage, log and signal analysis, regression testing |
 | Test environments | Vehicle testing, CarMaker, HiL, SiL |
-| Supporting language | Python |
+| Additional skills | Python, SQL/SQLite, pandas, NumPy, scikit-learn, FastAPI, retrieval-augmented generation (RAG), Docker |
 
 PLF = Precise Localization Framework; ODOM = odometry; LSDI and Atlas Map Reader are internal localization and map components.
 
@@ -65,10 +68,12 @@ Robin Hood flat hash map, small-buffer vector, ring buffer, and arena and object
 - **Verification:** Randomized tests against `std::vector`, `std::deque`, and `std::unordered_map`; adversarial hash collisions; live-instance counting for leaks and double destruction; exception-safety and aliasing tests.
 - **Measured:** Hash map insert 2.9x and erase 5.6x faster than `std::unordered_map` on 1M keys. Allocator gains are inflated by a slow `malloc` on the test toolchain, as documented in the repo.
 
-## Supporting Python Projects
+## Additional Skills: Python, Data and AI
+
+Beyond C++, I work with Python for data pipelines, analytics, and applied machine learning. These projects complement my systems work, for example for analyzing logs and signals and prototyping tools.
 
 <details>
-<summary>Python projects and published project achievements</summary>
+<summary>Python, data, and AI projects</summary>
 
 ### [Data & AI Platform](https://github.com/obilisettyravi/capstone-project)
 
