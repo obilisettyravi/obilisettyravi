@@ -4,7 +4,7 @@
 
 Senior Software Engineer specializing in C++ for real-time, sensor-driven systems. I build and debug C++ software for localization and map-based workflows, and I investigate complex failures across large codebases, from sensor inputs to system-level behavior.
 
-[Email](mailto:oravikiran2589@gmail.com) | [GitHub](https://github.com/obilisettyravi) | [Public projects](https://github.com/obilisettyravi?tab=repositories)
+[GitHub](https://github.com/obilisettyravi) | [Public projects](https://github.com/obilisettyravi?tab=repositories)
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white)
@@ -27,12 +27,15 @@ Senior Software Engineer specializing in C++ for real-time, sensor-driven system
 
 | Area | Focus |
 | :--- | :--- |
-| Primary language | C++ |
+| C++ language | C++14, templates and generic programming, RAII, move semantics, exception safety, const-correctness, iterators, header-only library design |
+| Memory and performance | Custom allocators (arena, object pool), placement new and object lifetime, cache-friendly layouts (CSR, open addressing), benchmarking, complexity analysis |
+| Data structures and algorithms | STL containers and allocators, Robin Hood hash map, k-d tree, ring buffer, Dijkstra, A*, Tarjan SCC, Kruskal MST, union-find |
 | Systems | Real-time and sensor-driven software, large codebases, automotive (ADAS, autonomous driving) |
-| Algorithms and data | Localization, sensor fusion inputs (GPS, odometry), coordinate transforms, HD maps, graph algorithms, spatial indexing |
+| Localization and geospatial | Localization, GPS and odometry inputs, sensor fusion (Extended Kalman Filter), coordinate transforms (WGS84, ECEF, ENU), HD maps, spatial indexing |
 | Map data | HERE, OpenDRIVE (XODR), ADASIS v3, Atlas |
 | Debugging | Root cause analysis, failure triage, log and signal analysis, regression testing |
 | Test environments | Vehicle testing, CarMaker, HiL, SiL |
+| Quality and tooling | Unit and randomized model-based testing, ASan and UBSan, CMake, GCC, Clang, GitHub Actions CI, Git |
 | Additional skills | Python, SQL/SQLite, pandas, NumPy, scikit-learn, FastAPI, retrieval-augmented generation (RAG), Docker |
 
 PLF = Precise Localization Framework; ODOM = odometry; HERE = HERE HD map data; XODR = OpenDRIVE road-network file format (ASAM); ADASIS v3 = standard interface for streaming map data (the map horizon) to ADAS functions.
