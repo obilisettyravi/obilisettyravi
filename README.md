@@ -1,43 +1,48 @@
-# Developer_Kiran | Automotive Software Engineer
+# Developer_Kiran | Senior Software Engineer
 
-**ADAS & Autonomous Driving | C++ & Python | Localization, HD Maps & Root Cause Analysis**
+**C++ Developer | Localization | HD Maps | Root Cause Analysis**
 
-I am a Software Engineer focused on automotive software development, vehicle localization, and investigating complex system behavior. My technical interests and experience span ADAS, Precise Localization Framework (PLF), HD maps, vehicle testing, and simulation.
+I am a Senior Software Engineer specializing in C++ development. My current work focuses on localization, HD maps, and root cause analysis in automotive software. I develop C++ software and investigate system behavior across localization signals and map-related workflows.
+
+C++ development is my primary professional focus. Python and my public data projects complement that experience.
 
 [Email](mailto:oravikiran2589@gmail.com) | [GitHub](https://github.com/obilisettyravi) | [Public projects](https://github.com/obilisettyravi?tab=repositories)
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![ADAS](https://img.shields.io/badge/Domain-ADAS-087F5B?style=flat)
 ![Localization](https://img.shields.io/badge/Focus-Localization-0969DA?style=flat)
 
-## Role & Engineering Focus
+## Current Role & Experience
 
-**Current role: Software Engineer**
+**Senior Software Engineer | C++ Development**
 
-My engineering focus connects software development with system-level investigation and validation:
+My current work brings together C++ development and three core areas of experience:
 
-- **Automotive software:** C++ and Python in ADAS and autonomous-driving contexts.
-- **Localization:** PLF, GPS, odometry (ODOM), LSDI, and the relationship between vehicle pose and map data.
-- **HD maps:** HD Map and Atlas Map Reader workflows within localization and vehicle software.
-- **Debugging:** Root cause analysis of software behavior, signal inconsistencies, and test failures.
-- **Validation:** Vehicle testing and simulation across CarMaker, Hardware-in-the-Loop (HiL), and Software-in-the-Loop (SiL).
+- **Localization:** Working with Precise Localization Framework (PLF), GPS, odometry (ODOM), LSDI, and vehicle-pose behavior.
+- **HD Maps:** Working with HD Map and Atlas Map Reader workflows in automotive software.
+- **Root Cause Analysis:** Investigating C++ software behavior, localization-signal inconsistencies, map-related issues, and test failures.
+
+My broader automotive experience includes ADAS, autonomous driving, vehicle testing, and simulation with CarMaker, Hardware-in-the-Loop (HiL), and Software-in-the-Loop (SiL).
 
 ## Technical Expertise
 
 | Area | Focus |
 | :--- | :--- |
-| Languages | C++, Python |
+| Primary development language | C++ |
+| Current experience | Localization, HD Maps, Root Cause Analysis |
 | Automotive domains | Advanced Driver Assistance Systems (ADAS), autonomous driving, automotive software development |
 | Localization & signals | Precise Localization Framework (PLF), GPS, ODOM, LSDI |
 | Mapping | High-definition maps (HD maps), Atlas Map Reader |
 | Investigation | Advanced debugging, root cause analysis, vehicle-test failure investigation |
 | Test environments | Vehicle testing, CarMaker, HiL, SiL |
-| Public project stack | Python, pandas, NumPy, SQLite, scikit-learn, FastAPI, ChromaDB, LangGraph, Docker |
+| Supporting language | Python |
 
-## Featured Projects
+## Supporting Public Projects
 
-These public projects demonstrate my Python and data-engineering work. Automotive and C++ portfolio projects are part of the roadmap below.
+My current public repositories showcase supporting Python and data-engineering work, rather than my primary C++ professional experience. Dedicated public C++ examples are planned in the portfolio roadmap below.
+
+<details>
+<summary>Python projects and published project achievements</summary>
 
 ### [Data & AI Platform](https://github.com/obilisettyravi/capstone-project)
 
@@ -67,12 +72,14 @@ A four-stage Python project for collecting, cleaning, analyzing, and visualizing
 - Included a persisted preprocessing/model pipeline and a document-retrieval API in the capstone's published implementation.
 - Published [TrendPulse](https://github.com/obilisettyravi/trendpulse-oravikiran) as a staged workflow with separate Python scripts for each processing step.
 
-## Learning & Portfolio Roadmap
+</details>
+
+## C++ Portfolio Roadmap
 
 - [ ] Publish a C++ localization replay project using synthetic GPS and odometry data, with timestamp and coordinate-frame tests.
-- [ ] Build a Python vehicle-log analysis tool with reproducible fault scenarios and a root-cause case study.
-- [ ] Demonstrate HD-map querying using public map formats, with malformed-input and coordinate-transform tests.
-- [ ] Publish a simulation regression example with explicit pass/fail criteria and reproducible reports.
+- [ ] Demonstrate C++ HD-map querying using public map formats, with malformed-input and coordinate-transform tests.
+- [ ] Publish a reproducible C++ debugging case study with a root-cause explanation and regression test.
+- [ ] Build a supporting Python vehicle-log analysis tool with reproducible fault scenarios.
 - [ ] Document architecture decisions, performance measurements, and limitations for each automotive project.
 
 ## Open-Source Contributions
@@ -83,7 +90,7 @@ My contribution roadmap prioritizes reproducible bug reports, regression tests, 
 
 ## Contact
 
-For engineering conversations about ADAS, autonomous driving, C++, Python, automotive software, localization, or vehicle validation:
+For Senior Software Engineer and C++ Developer opportunities focused on localization, HD maps, root cause analysis, and automotive software:
 
 **[oravikiran2589@gmail.com](mailto:oravikiran2589@gmail.com)**
 
