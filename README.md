@@ -19,7 +19,7 @@ Senior Software Engineer specializing in C++ for real-time, sensor-driven system
 **Senior Software Engineer | C++ Development**
 
 - **Real-time sensor data and localization:** C++ development on a precise localization framework (PLF) fusing GPS, odometry and related signals into vehicle pose.
-- **Geospatial and map software:** C++ work on HD-map reading and map-query workflows, including coordinate frames and map-data consumption.
+- **Geospatial and map software:** C++ work on HD-map reading and map-query workflows (HERE, OpenDRIVE/XODR, ADASIS v3, Atlas), including coordinate frames and map-data consumption.
 - **Root cause analysis:** Debugging C++ behavior, signal and timing inconsistencies, map-related defects and vehicle-test failures.
 - **Validation:** Vehicle testing and simulation with CarMaker, Hardware-in-the-Loop (HiL) and Software-in-the-Loop (SiL), in an ADAS and autonomous-driving context.
 
@@ -30,11 +30,12 @@ Senior Software Engineer specializing in C++ for real-time, sensor-driven system
 | Primary language | C++ |
 | Systems | Real-time and sensor-driven software, large codebases, automotive (ADAS, autonomous driving) |
 | Algorithms and data | Localization, sensor fusion inputs (GPS, odometry), coordinate transforms, HD maps, graph algorithms, spatial indexing |
+| Map data | HERE, OpenDRIVE (XODR), ADASIS v3, Atlas |
 | Debugging | Root cause analysis, failure triage, log and signal analysis, regression testing |
 | Test environments | Vehicle testing, CarMaker, HiL, SiL |
 | Additional skills | Python, SQL/SQLite, pandas, NumPy, scikit-learn, FastAPI, retrieval-augmented generation (RAG), Docker |
 
-PLF = Precise Localization Framework; ODOM = odometry; LSDI and Atlas Map Reader are internal localization and map components.
+PLF = Precise Localization Framework; ODOM = odometry; HERE = HERE HD map data; XODR = OpenDRIVE road-network file format (ASAM); ADASIS v3 = standard interface for streaming map data (the map horizon) to ADAS functions.
 
 ## C++ Projects
 
